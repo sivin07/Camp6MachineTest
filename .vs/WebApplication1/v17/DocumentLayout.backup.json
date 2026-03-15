@@ -1,0 +1,262 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\SIVIN\\PROJECTS\\WebApiMachinetest\\WebApplication1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{72134485-7636-4529-8724-70737A50588C}|WebApplication1\\WebApplication1.csproj|c:\\users\\sivin\\projects\\webapimachinetest\\webapplication1\\webapplication1\\controllers\\assetcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72134485-7636-4529-8724-70737A50588C}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\controllers\\assetcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72134485-7636-4529-8724-70737A50588C}|WebApplication1\\WebApplication1.csproj|c:\\users\\sivin\\projects\\webapimachinetest\\webapplication1\\webapplication1\\services\\iassetservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72134485-7636-4529-8724-70737A50588C}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\services\\iassetservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72134485-7636-4529-8724-70737A50588C}|WebApplication1\\WebApplication1.csproj|c:\\users\\sivin\\projects\\webapimachinetest\\webapplication1\\webapplication1\\services\\assetserviceimpl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72134485-7636-4529-8724-70737A50588C}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\services\\assetserviceimpl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72134485-7636-4529-8724-70737A50588C}|WebApplication1\\WebApplication1.csproj|c:\\users\\sivin\\projects\\webapimachinetest\\webapplication1\\webapplication1\\repositories\\ivendorrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72134485-7636-4529-8724-70737A50588C}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\repositories\\ivendorrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72134485-7636-4529-8724-70737A50588C}|WebApplication1\\WebApplication1.csproj|c:\\users\\sivin\\projects\\webapimachinetest\\webapplication1\\webapplication1\\repositories\\iassetrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72134485-7636-4529-8724-70737A50588C}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\repositories\\iassetrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72134485-7636-4529-8724-70737A50588C}|WebApplication1\\WebApplication1.csproj|c:\\users\\sivin\\projects\\webapimachinetest\\webapplication1\\webapplication1\\repositories\\assetrepositoryimpl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72134485-7636-4529-8724-70737A50588C}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\repositories\\assetrepositoryimpl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72134485-7636-4529-8724-70737A50588C}|WebApplication1\\WebApplication1.csproj|c:\\users\\sivin\\projects\\webapimachinetest\\webapplication1\\webapplication1\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{72134485-7636-4529-8724-70737A50588C}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72134485-7636-4529-8724-70737A50588C}|WebApplication1\\WebApplication1.csproj|c:\\users\\sivin\\projects\\webapimachinetest\\webapplication1\\webapplication1\\models\\assestdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72134485-7636-4529-8724-70737A50588C}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\models\\assestdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72134485-7636-4529-8724-70737A50588C}|WebApplication1\\WebApplication1.csproj|c:\\users\\sivin\\projects\\webapimachinetest\\webapplication1\\webapplication1\\controllers\\vendorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72134485-7636-4529-8724-70737A50588C}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\controllers\\vendorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72134485-7636-4529-8724-70737A50588C}|WebApplication1\\WebApplication1.csproj|c:\\users\\sivin\\projects\\webapimachinetest\\webapplication1\\webapplication1\\services\\vendorserviceimpl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72134485-7636-4529-8724-70737A50588C}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\services\\vendorserviceimpl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72134485-7636-4529-8724-70737A50588C}|WebApplication1\\WebApplication1.csproj|c:\\users\\sivin\\projects\\webapimachinetest\\webapplication1\\webapplication1\\services\\ivendorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72134485-7636-4529-8724-70737A50588C}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\services\\ivendorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72134485-7636-4529-8724-70737A50588C}|WebApplication1\\WebApplication1.csproj|c:\\users\\sivin\\projects\\webapimachinetest\\webapplication1\\webapplication1\\repositories\\vendorrepositoryimpl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72134485-7636-4529-8724-70737A50588C}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\repositories\\vendorrepositoryimpl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72134485-7636-4529-8724-70737A50588C}|WebApplication1\\WebApplication1.csproj|c:\\users\\sivin\\projects\\webapimachinetest\\webapplication1\\webapplication1\\webapplication1.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{72134485-7636-4529-8724-70737A50588C}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\webapplication1.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72134485-7636-4529-8724-70737A50588C}|WebApplication1\\WebApplication1.csproj|c:\\users\\sivin\\projects\\webapimachinetest\\webapplication1\\webapplication1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72134485-7636-4529-8724-70737A50588C}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Assetserviceimpl.cs",
+              "DocumentMoniker": "C:\\Users\\SIVIN\\PROJECTS\\WebApiMachinetest\\WebApplication1\\WebApplication1\\Services\\Assetserviceimpl.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Services\\Assetserviceimpl.cs",
+              "ToolTip": "C:\\Users\\SIVIN\\PROJECTS\\WebApiMachinetest\\WebApplication1\\WebApplication1\\Services\\Assetserviceimpl.cs*",
+              "RelativeToolTip": "WebApplication1\\Services\\Assetserviceimpl.cs*",
+              "ViewState": "AgIAABAAAAAAAAAAAAAswB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T05:45:39.848Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Ivendorrepository.cs",
+              "DocumentMoniker": "C:\\Users\\SIVIN\\PROJECTS\\WebApiMachinetest\\WebApplication1\\WebApplication1\\Repositories\\Ivendorrepository.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Repositories\\Ivendorrepository.cs",
+              "ToolTip": "C:\\Users\\SIVIN\\PROJECTS\\WebApiMachinetest\\WebApplication1\\WebApplication1\\Repositories\\Ivendorrepository.cs",
+              "RelativeToolTip": "WebApplication1\\Repositories\\Ivendorrepository.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAswBcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T05:43:32.796Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Assetcontroller.cs",
+              "DocumentMoniker": "C:\\Users\\SIVIN\\PROJECTS\\WebApiMachinetest\\WebApplication1\\WebApplication1\\Controllers\\Assetcontroller.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Controllers\\Assetcontroller.cs",
+              "ToolTip": "C:\\Users\\SIVIN\\PROJECTS\\WebApiMachinetest\\WebApplication1\\WebApplication1\\Controllers\\Assetcontroller.cs*",
+              "RelativeToolTip": "WebApplication1\\Controllers\\Assetcontroller.cs*",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAIkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T05:46:29.211Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Vendorcontroller.cs",
+              "DocumentMoniker": "C:\\Users\\SIVIN\\PROJECTS\\WebApiMachinetest\\WebApplication1\\WebApplication1\\Controllers\\Vendorcontroller.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Controllers\\Vendorcontroller.cs",
+              "ToolTip": "C:\\Users\\SIVIN\\PROJECTS\\WebApiMachinetest\\WebApplication1\\WebApplication1\\Controllers\\Vendorcontroller.cs",
+              "RelativeToolTip": "WebApplication1\\Controllers\\Vendorcontroller.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEMAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T05:47:16.377Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AssestDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\SIVIN\\PROJECTS\\WebApiMachinetest\\WebApplication1\\WebApplication1\\Models\\AssestDbContext.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Models\\AssestDbContext.cs",
+              "ToolTip": "C:\\Users\\SIVIN\\PROJECTS\\WebApiMachinetest\\WebApplication1\\WebApplication1\\Models\\AssestDbContext.cs",
+              "RelativeToolTip": "WebApplication1\\Models\\AssestDbContext.cs",
+              "ViewState": "AgIAAEcAAAAAAAAAAAAowCAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T05:28:23.789Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\SIVIN\\PROJECTS\\WebApiMachinetest\\WebApplication1\\WebApplication1\\appsettings.json",
+              "RelativeDocumentMoniker": "WebApplication1\\appsettings.json",
+              "ToolTip": "C:\\Users\\SIVIN\\PROJECTS\\WebApiMachinetest\\WebApplication1\\WebApplication1\\appsettings.json",
+              "RelativeToolTip": "WebApplication1\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-15T06:26:47.718Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Assetrepositoryimpl.cs",
+              "DocumentMoniker": "C:\\Users\\SIVIN\\PROJECTS\\WebApiMachinetest\\WebApplication1\\WebApplication1\\Repositories\\Assetrepositoryimpl.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Repositories\\Assetrepositoryimpl.cs",
+              "ToolTip": "C:\\Users\\SIVIN\\PROJECTS\\WebApiMachinetest\\WebApplication1\\WebApplication1\\Repositories\\Assetrepositoryimpl.cs*",
+              "RelativeToolTip": "WebApplication1\\Repositories\\Assetrepositoryimpl.cs*",
+              "ViewState": "AgIAADMAAAAAAAAAAAAgwDoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T05:44:14.069Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Iassetrepository.cs",
+              "DocumentMoniker": "C:\\Users\\SIVIN\\PROJECTS\\WebApiMachinetest\\WebApplication1\\WebApplication1\\Repositories\\Iassetrepository.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Repositories\\Iassetrepository.cs",
+              "ToolTip": "C:\\Users\\SIVIN\\PROJECTS\\WebApiMachinetest\\WebApplication1\\WebApplication1\\Repositories\\Iassetrepository.cs*",
+              "RelativeToolTip": "WebApplication1\\Repositories\\Iassetrepository.cs*",
+              "ViewState": "AgIAAAUAAAAAAAAAAAA0wBgAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T05:42:58.093Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Iassetservice.cs",
+              "DocumentMoniker": "C:\\Users\\SIVIN\\PROJECTS\\WebApiMachinetest\\WebApplication1\\WebApplication1\\Services\\Iassetservice.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Services\\Iassetservice.cs",
+              "ToolTip": "C:\\Users\\SIVIN\\PROJECTS\\WebApiMachinetest\\WebApplication1\\WebApplication1\\Services\\Iassetservice.cs*",
+              "RelativeToolTip": "WebApplication1\\Services\\Iassetservice.cs*",
+              "ViewState": "AgIAAAUAAAAAAAAAAAA0wBAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T05:44:59.603Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Ivendorservice.cs",
+              "DocumentMoniker": "C:\\Users\\SIVIN\\PROJECTS\\WebApiMachinetest\\WebApplication1\\WebApplication1\\Services\\Ivendorservice.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Services\\Ivendorservice.cs",
+              "ToolTip": "C:\\Users\\SIVIN\\PROJECTS\\WebApiMachinetest\\WebApplication1\\WebApplication1\\Services\\Ivendorservice.cs",
+              "RelativeToolTip": "WebApplication1\\Services\\Ivendorservice.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T05:45:20.175Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Vendorserviceimpl.cs",
+              "DocumentMoniker": "C:\\Users\\SIVIN\\PROJECTS\\WebApiMachinetest\\WebApplication1\\WebApplication1\\Services\\Vendorserviceimpl.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Services\\Vendorserviceimpl.cs",
+              "ToolTip": "C:\\Users\\SIVIN\\PROJECTS\\WebApiMachinetest\\WebApplication1\\WebApplication1\\Services\\Vendorserviceimpl.cs",
+              "RelativeToolTip": "WebApplication1\\Services\\Vendorserviceimpl.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAswCIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T05:45:54.832Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Vendorrepositoryimpl.cs",
+              "DocumentMoniker": "C:\\Users\\SIVIN\\PROJECTS\\WebApiMachinetest\\WebApplication1\\WebApplication1\\Repositories\\Vendorrepositoryimpl.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Repositories\\Vendorrepositoryimpl.cs",
+              "ToolTip": "C:\\Users\\SIVIN\\PROJECTS\\WebApiMachinetest\\WebApplication1\\WebApplication1\\Repositories\\Vendorrepositoryimpl.cs",
+              "RelativeToolTip": "WebApplication1\\Repositories\\Vendorrepositoryimpl.cs",
+              "ViewState": "AgIAAEQAAAAAAAAAAAAuwEsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T05:44:40.482Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "WebApplication1",
+              "DocumentMoniker": "C:\\Users\\SIVIN\\PROJECTS\\WebApiMachinetest\\WebApplication1\\WebApplication1\\WebApplication1.csproj",
+              "RelativeDocumentMoniker": "WebApplication1\\WebApplication1.csproj",
+              "ToolTip": "C:\\Users\\SIVIN\\PROJECTS\\WebApiMachinetest\\WebApplication1\\WebApplication1\\WebApplication1.csproj",
+              "RelativeToolTip": "WebApplication1\\WebApplication1.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-15T05:01:23.102Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\SIVIN\\PROJECTS\\WebApiMachinetest\\WebApplication1\\WebApplication1\\Program.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Program.cs",
+              "ToolTip": "C:\\Users\\SIVIN\\PROJECTS\\WebApiMachinetest\\WebApplication1\\WebApplication1\\Program.cs",
+              "RelativeToolTip": "WebApplication1\\Program.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABkAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T06:28:23.592Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
